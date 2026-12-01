@@ -35,7 +35,7 @@ Contentful ──GraphQL (ISR 1h)──▶ helpers/contentful.ts ──▶ serve
 ```
 contentful/   migrations (NNN_*.cjs + NNN_*.data.ts), cms:check rules, CMA client
 data/         knowledge/*.md → embeddings.json (RAG for /api/ask)
-docs/         cms/ (CONVENTIONS, HOW_TO_ADD)
+docs/         cms/ (CONVENTIONS, HOW_TO_ADD), emailjs/ (dashboard templates; paste-in copies)
 e2e/          Playwright: fixtures.ts, smoke, a11y (axe), responsive (overflow)
 migrations/   Supabase SQL
 scripts/      responsive-audit, icons, embed

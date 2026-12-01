@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light only" />
+		<meta name="supported-color-schemes" content="light only" />
+		<title>New message from {{name}}</title>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap"
+			rel="stylesheet"
+		/>
+		<style>
+			@media (max-width: 620px) {
+				.pad { padding-left: 24px !important; padding-right: 24px !important; }
+				.display { font-size: 36px !important; }
+			}
+			a { color: #b83800; }
+		</style>
+	</head>
+	<body style="margin:0;padding:0;background:#e9e8e2;">
+		<!-- Preheader: inbox preview text -->
+		<div style="display:none;max-height:0;overflow:hidden;opacity:0;">
+			{{name}} ({{email}}) sent a message through your portfolio.
+		</div>
+
+		<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#e9e8e2;">
+			<tr>
+				<td align="center" style="padding:32px 12px;">
+					<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#f2f1ec;border:1px solid #d6d5ce;">
+
+						<!-- Ink masthead -->
+						<tr>
+							<td class="pad" style="background:#0b0b0b;padding:20px 40px;">
+								<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+									<tr>
+										<td style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#f2f1ec;">
+											<span style="display:inline-block;width:8px;height:8px;background:#ff4d00;margin-right:10px;vertical-align:middle;"></span>Nithin Pradeep
+										</td>
+										<td align="right" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#8c8a84;">
+											Contact / Inbox
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+
+						<!-- Orange rule -->
+						<tr><td style="background:#ff4d00;height:4px;line-height:4px;font-size:0;">&nbsp;</td></tr>
+
+						<!-- Headline -->
+						<tr>
+							<td class="pad" style="padding:48px 40px 8px;">
+								<p style="margin:0 0 16px;font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#5e5c57;">
+									(01) New message
+								</p>
+								<h1 class="display" style="margin:0;font-family:'Inter Tight','Helvetica Neue',Arial,sans-serif;font-weight:600;font-size:44px;line-height:1;letter-spacing:-0.035em;color:#0b0b0b;">
+									From <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-0.01em;">{{name}}</span>.
+								</h1>
+							</td>
+						</tr>
+
+						<!-- Sender details -->
+						<tr>
+							<td class="pad" style="padding:32px 40px 0;">
+								<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #0b0b0b;">
+									<tr>
+										<td width="110" valign="top" style="padding:14px 0;border-bottom:1px solid #d6d5ce;font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#5e5c57;">
+											(02) Name
+										</td>
+										<td valign="top" style="padding:14px 0;border-bottom:1px solid #d6d5ce;font-family:'Inter Tight','Helvetica Neue',Arial,sans-serif;font-size:16px;color:#0b0b0b;">
+											{{name}}
+										</td>
+									</tr>
+									<tr>
+										<td width="110" valign="top" style="padding:14px 0;border-bottom:1px solid #d6d5ce;font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#5e5c57;">
+											(03) Email
+										</td>
+										<td valign="top" style="padding:14px 0;border-bottom:1px solid #d6d5ce;font-family:'Inter Tight','Helvetica Neue',Arial,sans-serif;font-size:16px;color:#0b0b0b;">
+											<a href="mailto:{{email}}" style="color:#b83800;text-decoration:underline;">{{email}}</a>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+
+						<!-- Message -->
+						<tr>
+							<td class="pad" style="padding:32px 40px 8px;">
+								<p style="margin:0 0 12px;font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#5e5c57;">
+									(04) Message
+								</p>
+								<div style="padding:20px 24px;background:#e9e8e2;border-left:3px solid #ff4d00;font-family:'Inter Tight','Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.55;color:#0b0b0b;white-space:pre-wrap;word-break:break-word;">{{message}}</div>
+							</td>
+						</tr>
+
+						<!-- Reply CTA -->
+						<tr>
+							<td class="pad" style="padding:32px 40px 48px;">
+								<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+									<tr>
+										<td style="background:#0b0b0b;border-radius:999px;">
+											<a href="mailto:{{email}}?subject=Re:%20your%20message" style="display:inline-block;padding:14px 26px;font-family:'Inter Tight','Helvetica Neue',Arial,sans-serif;font-size:15px;font-weight:500;color:#f2f1ec;text-decoration:none;">
+												Reply to {{name}} &nbsp;<span style="color:#ff4d00;">&rarr;</span>
+											</a>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+
+						<!-- Footer -->
+						<tr>
+							<td class="pad" style="padding:18px 40px;border-top:1px solid #d6d5ce;">
+								<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+									<tr>
+										<td style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#5e5c57;">
+											Sent from the contact form
+										</td>
+										<td align="right" style="font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;">
+											<a href="https://portfolio-nithin.vercel.app" style="color:#b83800;text-decoration:none;">portfolio-nithin.vercel.app</a>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+
+					</table>
+				</td>
+			</tr>
+		</table>
+	</body>
+</html>
